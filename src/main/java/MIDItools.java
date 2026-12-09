@@ -26,7 +26,7 @@ public class MIDItools {
             noteval += 1;
         }
         noteval += (octave+1)*12;
-        if(noteval > 127) {
+        if(noteval < 0) {
             return 0;
         }
         return noteval;
