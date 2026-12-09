@@ -5,25 +5,19 @@ public class MIDItools {
             return 0;
         }
         switch(note) {
-            case 'C':
-                break;
-            case 'D':
-                noteval = 2;
-                break;
-            case 'E':
-                noteval = 4;
-                break;
-            case 'F':
-                noteval = 5;
-                break;
-            case 'G':
-                noteval = 7;
-                break;
-            case 'A':
-                noteval = 9;
-                break;
             case 'B':
-                noteval = 11;
+                noteval += 2;
+            case 'A':
+                noteval += 2;
+            case 'G':
+                noteval += 2;
+            case 'F':
+                noteval += 1;
+            case 'E':
+                noteval += 2;
+            case 'D':
+                noteval += 2;
+            case 'C':
                 break;
             default:
                 return 0;
